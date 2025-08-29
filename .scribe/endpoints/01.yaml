@@ -1,0 +1,148 @@
+name: Profile
+description: ''
+endpoints:
+  -
+    httpMethods:
+      - GET
+    uri: api/profile
+    metadata:
+      groupName: Profile
+      groupDescription: ''
+      subgroup: ''
+      subgroupDescription: ''
+      title: |-
+        Get Authenticated User Profile
+
+        Returns the currently authenticated user's profile data.
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    cleanUrlParameters: []
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses:
+      -
+        status: 200
+        content: |-
+          {
+            "message": "Profile fetched successfully.",
+            "data": {
+               "id": 3,
+               "name": "Muhammad Naufal Dzaki adani",
+               "email": "dzaki@example.com",
+               "profile_picture_url": "http://127.0.0.1:8000/storage/profile_pictures/example.png",
+               "phone_number": "0895347303446",
+               "address": "jln. granit nila 6.3 KBD",
+               "created_at": "2025-07-20 13:44:33",
+               "updated_at": "2025-07-20 15:46:15"
+            }
+          }
+        headers: []
+        description: success
+        custom: []
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+    custom: []
+  -
+    httpMethods:
+      - POST
+    uri: api/profile
+    metadata:
+      groupName: Profile
+      groupDescription: ''
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'Update Profile User'
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    cleanUrlParameters: []
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters:
+      name:
+        name: name
+        description: "The user's name."
+        required: true
+        example: 'Naufal Dzaki'
+        type: string
+        enumValues: []
+        exampleWasSpecified: true
+        nullable: false
+        custom: []
+      phone_number:
+        name: phone_number
+        description: "nullable The user's Phone Number."
+        required: false
+        example: '089511111111'
+        type: string
+        enumValues: []
+        exampleWasSpecified: true
+        nullable: true
+        custom: []
+      address:
+        name: address
+        description: "nullable The user's address."
+        required: false
+        example: 'Jl. Pemuda Pancasila No. 01'
+        type: string
+        enumValues: []
+        exampleWasSpecified: true
+        nullable: true
+        custom: []
+      profile_picture:
+        name: profile_picture
+        description: 'Nullable Max 2048.'
+        required: false
+        example: consequatur
+        type: image
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: true
+        custom: []
+    cleanBodyParameters:
+      name: 'Naufal Dzaki'
+      phone_number: '089511111111'
+      address: 'Jl. Pemuda Pancasila No. 01'
+      profile_picture: consequatur
+    fileParameters: []
+    responses:
+      -
+        status: 200
+        content: |-
+          {
+            "message": "Profile updated successfully.",
+            "data": {
+               "id": 3,
+               "name": "Muhammad Naufal Dzaki adani",
+               "email": "dzaki@example.com",
+               "profile_picture_url": "http://127.0.0.1:8000/storage/profile_pictures/WK620QI70ZsA1wnwDmh43DFxX4oKdagd7sPmEgmQ.png",
+               "phone_number": "0895347303446",
+               "address": "jln. granit nila 6.3 KBD",
+               "created_at": "2025-07-20 13:44:33",
+               "updated_at": "2025-07-20 15:46:15"
+            }
+          }
+        headers: []
+        description: success
+        custom: []
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+    custom: []
